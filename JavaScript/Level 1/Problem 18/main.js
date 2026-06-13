@@ -1,0 +1,13 @@
+const readline = require('readline');
+
+const rl = readline.createInterface({
+    input: process.stdin,
+    output: process.stdout
+});
+
+rl.question('Enter Number: ', (input) => {
+    const number = parseInt(input);
+    const result = 10 + (number % 10);
+    console.log('Result = ' + result);
+    rl.close();
+});
